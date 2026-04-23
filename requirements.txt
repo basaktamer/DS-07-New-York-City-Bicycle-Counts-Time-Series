@@ -1,0 +1,5 @@
+pandas
+statsmodels
+matplotlib
+streamlit
+plotly
